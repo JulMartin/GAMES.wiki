@@ -14,12 +14,12 @@ Es werden zwei Arten von Zielen definiert. Einerseits soll durch die Aufbereitun
 Neben den übergeordneten Zielen lassen sich folgende Forschungsfragen (inkl. beispielhafter
 Subforschungsfragen) formulieren:
 * Welche technischen, konzeptuellen und didaktischen Aspekte müssen bei der Erstellung, der Gestaltung, der Implementierung sowie der Dissemination und Nutzung der Mobile App berücksichtigt werden?
-** Wie kann das User Interface optimal konzipiert werden, sodass die Anforderungen, die sich hauptsächlich aus der Zielgruppenorientierung ergeben, abgedeckt sind?
+> * Wie kann das User Interface optimal konzipiert werden, sodass die Anforderungen, die sich hauptsächlich aus der Zielgruppenorientierung ergeben, abgedeckt sind?
 * Welche thematischen Möglichkeiten durch die Aufarbeitung der vorhandenen Entitäten
 und Objekte bieten sich für den Standort an und welchen Einfluss hat dies auf die Datenmodellierung und -präsentation?
-** Welche Themengebiete lassen sich so abdecken, dass auch die Praktikabilität des realen Spaziergangs zufriedenstellend berücksichtigt ist? (z.B. ausreichende Stationendichte)
+> * Welche Themengebiete lassen sich so abdecken, dass auch die Praktikabilität des realen Spaziergangs zufriedenstellend berücksichtigt ist? (z.B. ausreichende Stationendichte)
 * Welche Nutzungsmuster der App können ausgemacht werden, inwiefern sind diese didaktisch einzuordnen und welche Auswirkungen können diese sowie die Eindrücke der Nutzer:innen auf die Projektumsetzung haben?
-** Welche Wegmuster können festgestellt werden und welche Bedeutung könnte ihnen zugeschrieben werden? (z.B. kehren die Nutzer:innen vermehrt an einer Stelle um und besuchen eine Station nochmals?)
+> * Welche Wegmuster können festgestellt werden und welche Bedeutung könnte ihnen zugeschrieben werden? (z.B. kehren die Nutzer:innen vermehrt an einer Stelle um und besuchen eine Station nochmals?)
 Letztendlich wird durch das Projekt ein Musterbeispiel erstellt, das ebenso auf alle relevanten
 Aspekte hin kritisch reflektiert wird. Hiermit wird ein wertvoller interdisziplinärer Beitrag geleistet, denn zukünftige digitale Aufbereitungen geschichtsträchtiger Orte und Objekte können
 sich an den Erkenntnissen und Ergebnissen des Projekts orientieren und darauf aufbauen. Zu
