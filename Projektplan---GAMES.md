@@ -40,8 +40,8 @@ diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. de
 |----|-------------------------|-------------|--------|--------------:|
 | 1  | Mayer                   | Rosa-Maria  | f      | Mag. Dr. phil |
 | 2  | Atzenhofer-Baumgartner  | Florian     | m      | MA MEd.       |
-| 3  | Eibinger                | Julia       | F      | MA            |
-| 4  | Lohan                   | Reinhild    | F      | Mag. Dr. phil |
+| 1  | Eibinger                | Julia       | f      | MA            |
+| 2  | Lohan                   | Reinhild    | f      | Mag. Dr. phil |
 
 ## Wissenschaftlicher Mehrwert/Zielgruppen
 
