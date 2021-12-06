@@ -7,6 +7,29 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 
 ## Projektziele
 
+Das Pilotprojekt geht beispielhaft der Frage nach, inwiefern eine zweckgebundene Aufbereitung von Archivdaten in Verbindung mit interaktiven Präsentations- und Nutzungsformen gebracht werden kann. Vor dem Hintergrund unkonventioneller Lernangebote soll hierfür eine
+gamifizierte Mobile App erstellt werden, welche Nutzer:innen verschiedener Anspruchsniveaus als digitaler Guide dient, um Auszüge aus der Grazer Universitäts- und Wissenschaftsgeschichte kennenzulernen.
+Es werden zwei Arten von Zielen definiert. Einerseits soll durch die Aufbereitung und Verwertung der gesichteten Daten aus dem Grazer Universitätsarchiv eine Langzeitarchivierung erreicht und eine Mobile App erstellt werden. Andererseits werden verschiedene dabei aufkommende Fragestellungen bzgl. der tatsächlichen Wissensvermittlung aus geistes- und bildungswissenschaftlicher sowie geschichtsdidaktischer Perspektive beantwortet.
+Neben den übergeordneten Zielen lassen sich folgende Forschungsfragen (inkl. beispielhafter
+Subforschungsfragen) formulieren:
+● Welche technischen, konzeptuellen und didaktischen Aspekte müssen bei der Erstellung, der Gestaltung, der Implementierung sowie der Dissemination und Nutzung der
+Mobile App berücksichtigt werden?
+○ Wie kann das User Interface optimal konzipiert werden, sodass die Anforderungen, die sich hauptsächlich aus der Zielgruppenorientierung ergeben, abgedeckt
+sind?
+● Welche thematischen Möglichkeiten durch die Aufarbeitung der vorhandenen Entitäten
+und Objekte bieten sich für den Standort an und welchen Einfluss hat dies auf die Datenmodellierung und -präsentation?
+○ Welche Themengebiete lassen sich so abdecken, dass auch die Praktikabilität
+des realen Spaziergangs zufriedenstellend berücksichtigt ist? (z.B. ausreichende
+Stationendichte)
+● Welche Nutzungsmuster der App können ausgemacht werden, inwiefern sind diese didaktisch einzuordnen und welche Auswirkungen können diese sowie die Eindrücke der Nutzer:innen auf die Projektumsetzung haben?
+○ Welche Wegmuster können festgestellt werden und welche Bedeutung könnte
+ihnen zugeschrieben werden? (z.B. kehren die Nutzer:innen vermehrt an einer
+Stelle um und besuchen eine Station nochmals?)
+Letztendlich wird durch das Projekt ein Musterbeispiel erstellt, das ebenso auf alle relevanten
+Aspekte hin kritisch reflektiert wird. Hiermit wird ein wertvoller interdisziplinärer Beitrag geleistet, denn zukünftige digitale Aufbereitungen geschichtsträchtiger Orte und Objekte können
+sich an den Erkenntnissen und Ergebnissen des Projekts orientieren und darauf aufbauen. Zu
+diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. des Workflows angefertigt. Diese ermöglichen eine Nachnutzung und Weiterentwicklung auch nach Ablauf des Projektes.
+
 ## Projektorganisation
 
 ## Situationsanalyse / IST-Zustand
@@ -22,7 +45,21 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 
 ## Wissenschaftlicher Mehrwert/Zielgruppen
 
-
+Der Einsatz von Mobile Apps in institutionalisierten Lernorten, allen voran Museen, hat in den
+letzten Jahren massiv zugenommen. Allerdings werden solche Lernangebote kulturellen Erbes
+außerhalb dieser Räume weit weniger oft erstellt und genutzt (Bekele & Champion, 2019).
+Neue, außerschulische bzw. nicht-formale Lernformen können jedoch zurzeit an Relevanz gewinnen - etwa im Kontext des Lebensweltbezugs von Lernenden, der Global Citizenship sowie
+des Konzepts ‚Lebenslanges Lernen‘ (Baar & Schönknecht, 2018).
+Beim Endprodukt des Projekts handelt es sich um eine gamifizierte Mobile App mit regionalhistorischen Inhalten. Insofern ist das Projekt im Lichte digitaler Didaktik sowie digitaler Quellenkritik zu sehen, welche als zwei momentan aufstrebende Felder betrachtet werden können
+(Schlör, 2021). Da diese jedoch erst wissenschaftlich erarbeitet werden, kommt ihnen das Projekt als praktische Erprobung theoretischer Inhalte zugute.
+Weiters nutzt das Projekt den Bereich der Digital Humanities in Zusammenhang mit konkreten
+edukativen bzw. pädagogischen Praktiken. Im Zuge dessen wird über eine bloße Modellierung
+von neu gesichteten Archivdaten hinausgegangen, die Wichtigkeit von ‚Lehre‘ betont (Rapp,
+2020) und die Daten werden didaktisch adäquat – nach empirisch erwiesenen Standards (vgl.
+Nieding, Ohler & Rey, 2015) – weiterverarbeitet und präsentiert.
+Während sich die Ergebnisse konventioneller DH-Projekte - auch im Raum Graz - meist an
+einen relativ eingeschränkten Personenkreis richten, ermöglicht dieses Projekt eine niederschwellige Rezeption von bzw. Interaktion mit den aufbereiteten Daten und somit ein breites
+Publikum ab ca. 14 Jahren. Durch die Nutzung einer Mobile App kann dadurch auch das Nutzungs- und Rezeptionsverhalten reflektiert werden, was in Projekten dieser Art bisher ausgespart wurde.
 
 # Projektstrukturplan
 
@@ -58,4 +95,5 @@ of Graz. (2. Aufl.). Leykam.
 10. Schweigert, H. (1979). DEHIO Graz. Berger.
 
 ## Abkürzungen
+
 ## Glossar
