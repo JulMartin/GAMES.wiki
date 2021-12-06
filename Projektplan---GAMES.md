@@ -70,6 +70,7 @@ siehe GAMES_PSP.png im Repository
 
 # Ablaufplan
 siehe GAMES_Gantt.png im Repository
+
 ## Zeitliche Verordnung und Abhängigkeit der Working Packages
 ## Visuelle Darstellung
 ## Festmachen kritischer Zeitpunkte
