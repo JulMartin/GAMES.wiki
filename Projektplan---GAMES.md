@@ -43,6 +43,11 @@ diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. de
 | 1  | Eibinger                | Julia       | f      | MA            |
 | 2  | Lohan                   | Reinhild    | f      | Mag. Dr. phil |
 
+Institutionen 
+1       Karl-Franzens-Universität Graz, ZIM – Zentrum für Informationsmodellierung (Austrian Centre for Digital Humanities)
+2	Karl-Franzens-Universität Graz, Institut für Geschichte 
+
+
 ## Wissenschaftlicher Mehrwert/Zielgruppen
 
 Der Einsatz von Mobile Apps in institutionalisierten Lernorten, allen voran Museen, hat in den
