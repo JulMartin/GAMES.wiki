@@ -21,6 +21,9 @@ Subforschungsfragen) formulieren:
 
 Letztendlich wird durch das Projekt ein Musterbeispiel erstellt, das ebenso auf alle relevanten Aspekte hin kritisch reflektiert wird. Hiermit wird ein wertvoller interdisziplinärer Beitrag geleistet, denn zukünftige digitale Aufbereitungen geschichtsträchtiger Orte und Objekte können sich an den Erkenntnissen und Ergebnissen des Projekts orientieren und darauf aufbauen. Zu diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. des Workflows angefertigt. Diese ermöglichen eine Nachnutzung und Weiterentwicklung auch nach Ablauf des Projektes.
 
+Ungeachtet der Beantwortung aufgestellter Forschungsfragen werden einerseits neue Erkenntnisse zu didaktisch adäquaten und zeitgemäßen Techniken der Wissensvermittlung erwartet. Zum anderen wird ein leicht umsetzbarer Workflow für die Entwicklung einer interaktiven Mobile App an der Universität Graz angelegt, der auch in weiterer Folge nutzbar bleibt und somit in zukünftigen Projekten mit ähnlich angelegten Zielvorstellungen umgesetzt werden
+kann.
+
 ## Projektorganisation
 
 ## Situationsanalyse / IST-Zustand
@@ -43,21 +46,14 @@ Institutionen
 
 ## Wissenschaftlicher Mehrwert/Zielgruppen
 
-Der Einsatz von Mobile Apps in institutionalisierten Lernorten, allen voran Museen, hat in den
-letzten Jahren massiv zugenommen. Allerdings werden solche Lernangebote kulturellen Erbes
-außerhalb dieser Räume weit weniger oft erstellt und genutzt (Bekele & Champion, 2019).
-Neue, außerschulische bzw. nicht-formale Lernformen können jedoch zurzeit an Relevanz gewinnen - etwa im Kontext des Lebensweltbezugs von Lernenden, der Global Citizenship sowie
+Der Einsatz von Mobile Apps in institutionalisierten Lernorten, allen voran Museen, hat in den letzten Jahren massiv zugenommen. Allerdings werden solche Lernangebote kulturellen Erbes außerhalb dieser Räume weit weniger oft erstellt und genutzt (Bekele & Champion, 2019). Neue, außerschulische bzw. nicht-formale Lernformen können jedoch zurzeit an Relevanz gewinnen - etwa im Kontext des Lebensweltbezugs von Lernenden, der Global Citizenship sowie
 des Konzepts ‚Lebenslanges Lernen‘ (Baar & Schönknecht, 2018).
-Beim Endprodukt des Projekts handelt es sich um eine gamifizierte Mobile App mit regionalhistorischen Inhalten. Insofern ist das Projekt im Lichte digitaler Didaktik sowie digitaler Quellenkritik zu sehen, welche als zwei momentan aufstrebende Felder betrachtet werden können
-(Schlör, 2021). Da diese jedoch erst wissenschaftlich erarbeitet werden, kommt ihnen das Projekt als praktische Erprobung theoretischer Inhalte zugute.
-Weiters nutzt das Projekt den Bereich der Digital Humanities in Zusammenhang mit konkreten
-edukativen bzw. pädagogischen Praktiken. Im Zuge dessen wird über eine bloße Modellierung
-von neu gesichteten Archivdaten hinausgegangen, die Wichtigkeit von ‚Lehre‘ betont (Rapp,
-2020) und die Daten werden didaktisch adäquat – nach empirisch erwiesenen Standards (vgl.
-Nieding, Ohler & Rey, 2015) – weiterverarbeitet und präsentiert.
-Während sich die Ergebnisse konventioneller DH-Projekte - auch im Raum Graz - meist an
-einen relativ eingeschränkten Personenkreis richten, ermöglicht dieses Projekt eine niederschwellige Rezeption von bzw. Interaktion mit den aufbereiteten Daten und somit ein breites
-Publikum ab ca. 14 Jahren. Durch die Nutzung einer Mobile App kann dadurch auch das Nutzungs- und Rezeptionsverhalten reflektiert werden, was in Projekten dieser Art bisher ausgespart wurde.
+
+Beim Endprodukt des Projekts handelt es sich um eine gamifizierte Mobile App mit regionalhistorischen Inhalten. Insofern ist das Projekt im Lichte digitaler Didaktik sowie digitaler Quellenkritik zu sehen, welche als zwei momentan aufstrebende Felder betrachtet werden können (Schlör, 2021). Da diese jedoch erst wissenschaftlich erarbeitet werden, kommt ihnen das Projekt als praktische Erprobung theoretischer Inhalte zugute.
+
+Weiters nutzt das Projekt den Bereich der Digital Humanities in Zusammenhang mit konkreten edukativen bzw. pädagogischen Praktiken. Im Zuge dessen wird über eine bloße Modellierung von neu gesichteten Archivdaten hinausgegangen, die Wichtigkeit von ‚Lehre‘ betont (Rapp, 2020) und die Daten werden didaktisch adäquat – nach empirisch erwiesenen Standards (vgl. Nieding, Ohler & Rey, 2015) – weiterverarbeitet und präsentiert.
+
+Während sich die Ergebnisse konventioneller DH-Projekte - auch im Raum Graz - meist an einen relativ eingeschränkten Personenkreis richten, ermöglicht dieses Projekt eine niederschwellige Rezeption von bzw. Interaktion mit den aufbereiteten Daten und somit ein breites Publikum ab ca. 14 Jahren. Durch die Nutzung einer Mobile App kann dadurch auch das Nutzungs- und Rezeptionsverhalten reflektiert werden, was in Projekten dieser Art bisher ausgespart wurde.
 
 # Projektstrukturplan
 
