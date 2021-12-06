@@ -46,6 +46,7 @@ diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. de
 Institutionen
  
 1       Karl-Franzens-Universität Graz, ZIM – Zentrum für Informationsmodellierung (Austrian Centre for Digital Humanities)
+
 2	Karl-Franzens-Universität Graz, Institut für Geschichte 
 
 
