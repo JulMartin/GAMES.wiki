@@ -13,7 +13,16 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 
 ## Definition der Rollen des Projektteams
 
+|    | Last name               | First name  | gender |        degree |
+|----|-------------------------|-------------|--------|--------------:|
+| 1  | Mayer                   | Rosa-Maria  | f      | Mag. Dr. phil |
+| 2  | Atzenhofer-Baumgartner  | Florian     | m      | MA MEd.       |
+| 3  | Eibinger                | Julia       | F      | MA            |
+| 4  | Lohan                   | Reinhild    | F      | Mag. Dr. phil |
+
 ## Wissenschaftlicher Mehrwert/Zielgruppen
+
+
 
 # Projektstrukturplan
 
@@ -33,5 +42,21 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 
 # Anhang
 ## Literatur
+1. Baar, R., & Schönknecht, G. (2018). Außerschulische Lernorte: didaktische und methodische Grundlagen. Beltz.
+2. Bekele, M. K., & Champion, E. (2019). A comparison of immersive realities and interaction methods: Cultural learning in virtual heritage. Frontiers in Robotics and AI, 6,
+91.
+3. Grazer Universitätsbund & Kernbauer, A. (2020). Science Trail Graz. Auf den Spuren
+wissenschaftlicher Leistungen von Weltrang, Persönlichkeiten und deren Wirkungsstätten. Leykam.
+4. Höller, C. (2002). Geschichte auf Stein. Gedenktafeln und Inschriften in Graz. Edition
+Strahalm.
+5. Leljak, G. & Wentner, A. (2019). Uni Graz-Guide. Architektur und Kunst am Campus
+der Karl-Franzens-Universität. Architecture and Art on the Campus of the University
+of Graz. (2. Aufl.). Leykam.
+6. Nieding, G., Ohler, P., & Rey, G. D. (2015). Lernen mit Medien. UTB.
+7. Popelka, F. (1959). Geschichte der Stadt Graz (2. Aufl.). Selbstverlag der Stadtgemeinde Graz.
+8. Rapp, A. (2020). Forschen und Lehren in einer digital geprägten Welt: Digitale Didaktik im Darmstädter Modell der Digital Humanities. https://tuprints.ulb.tu-darmstadt.de/17194/.
+9. Schlör, B. (2021). Digitale Quellenkritik. https://wiki.de.dariah.eu/display/DQ/Digitale+Quellenkritik%3A+Startseite.
+10. Schweigert, H. (1979). DEHIO Graz. Berger.
+
 ## Abkürzungen
 ## Glossar
