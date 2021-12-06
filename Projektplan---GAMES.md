@@ -30,12 +30,12 @@ kann.
 
 ## Definition der Rollen des Projektteams
 
-|    | Last name               | First name  | gender |        degree |
-|----|-------------------------|-------------|--------|--------------:|
-| 1  | Mayer                   | Rosa-Maria  | f      | Mag. Dr. phil |
-| 2  | Atzenhofer-Baumgartner  | Florian     | m      | MA MEd.       |
-| 1  | Eibinger                | Julia       | f      | MA            |
-| 2  | Lohan                   | Reinhild    | f      | Mag. Dr. phil |
+|    | Last name               | First name  | gender |        degree | position       | role                        |
+|----|-------------------------|-------------|--------|--------------:|----------------|-----------------------------|
+| 1  | Mayer                   | Rosa-Maria  | f      | Mag. Dr. phil | Senior PostDoc | Project Management          |
+| 1  | Atzenhofer-Baumgartner  | Florian     | m      | MA MEd.       | PraeDoc        | Data Wrangling, Didactics   |
+| 1  | Eibinger                | Julia       | F      | MA            | PraeDoc        | Coding, Web/App Development |
+| 2  | Lohan                   | Reinhild    | F      | Mag. Dr. phil | PostDoc        | Archival Management         |
 
 Institutionen
  
