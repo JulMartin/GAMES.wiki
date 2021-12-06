@@ -1,4 +1,4 @@
-"Graz Gamified Science Stroll – ein real-interaktiver Spaziergang durch die Grazer Universitäts- und Wissenschaftsgeschichte mittels Mobile App"
+Graz Gamified Science Stroll – ein real-interaktiver Spaziergang durch die Grazer Universitäts- und Wissenschaftsgeschichte mittels Mobile App
 
 # Projektbeschreibung 
 ## Projektdefinition
