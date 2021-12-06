@@ -43,8 +43,7 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 # Anhang
 ## Literatur
 1. Baar, R., & Schönknecht, G. (2018). Außerschulische Lernorte: didaktische und methodische Grundlagen. Beltz.
-2. Bekele, M. K., & Champion, E. (2019). A comparison of immersive realities and interaction methods: Cultural learning in virtual heritage. Frontiers in Robotics and AI, 6,
-91.
+2. Bekele, M. K., & Champion, E. (2019). A comparison of immersive realities and interaction methods: Cultural learning in virtual heritage. Frontiers in Robotics and AI, 6, 91.
 3. Grazer Universitätsbund & Kernbauer, A. (2020). Science Trail Graz. Auf den Spuren
 wissenschaftlicher Leistungen von Weltrang, Persönlichkeiten und deren Wirkungsstätten. Leykam.
 4. Höller, C. (2002). Geschichte auf Stein. Gedenktafeln und Inschriften in Graz. Edition
