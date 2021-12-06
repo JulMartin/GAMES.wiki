@@ -62,14 +62,14 @@ Publikum ab ca. 14 Jahren. Durch die Nutzung einer Mobile App kann dadurch auch 
 # Projektstrukturplan
 
 ## Working Packages/Projektphasen 
-### Definition und Beschreibung der Working Packages
-### Zugeordnete der Personen aus dem Projektteam
-### Zuordnung der Tasks und Milestones
+siehe Projects und Issues
 ## Visuelle Darstellung des Projektstrukturplan (z.B. als Baum)
+siehe GAMES_PSP.png im Repository
 ## Grobe Aufwands- und Risikoabschätzung der Tasks bzw. Feststellen kritischer Tasks und möglicher Alternativen [freier]
 
 
 # Ablaufplan
+siehe GAMES_Gantt.png im Repository
 ## Zeitliche Verordnung und Abhängigkeit der Working Packages
 ## Visuelle Darstellung
 ## Festmachen kritischer Zeitpunkte
