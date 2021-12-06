@@ -7,23 +7,19 @@ Die Möglichkeit der Wissensvermittlung mittels digitaler Methoden beinhaltet di
 
 ## Projektziele
 
-Das Pilotprojekt geht beispielhaft der Frage nach, inwiefern eine zweckgebundene Aufbereitung von Archivdaten in Verbindung mit interaktiven Präsentations- und Nutzungsformen gebracht werden kann. Vor dem Hintergrund unkonventioneller Lernangebote soll hierfür eine
-gamifizierte Mobile App erstellt werden, welche Nutzer:innen verschiedener Anspruchsniveaus als digitaler Guide dient, um Auszüge aus der Grazer Universitäts- und Wissenschaftsgeschichte kennenzulernen.
+Das Pilotprojekt geht beispielhaft der Frage nach, inwiefern eine zweckgebundene Aufbereitung von Archivdaten in Verbindung mit interaktiven Präsentations- und Nutzungsformen gebracht werden kann. Vor dem Hintergrund unkonventioneller Lernangebote soll hierfür eine gamifizierte Mobile App erstellt werden, welche Nutzer:innen verschiedener Anspruchsniveaus als digitaler Guide dient, um Auszüge aus der Grazer Universitäts- und Wissenschaftsgeschichte kennenzulernen.
 Es werden zwei Arten von Zielen definiert. Einerseits soll durch die Aufbereitung und Verwertung der gesichteten Daten aus dem Grazer Universitätsarchiv eine Langzeitarchivierung erreicht und eine Mobile App erstellt werden. Andererseits werden verschiedene dabei aufkommende Fragestellungen bzgl. der tatsächlichen Wissensvermittlung aus geistes- und bildungswissenschaftlicher sowie geschichtsdidaktischer Perspektive beantwortet.
 
 Neben den übergeordneten Zielen lassen sich folgende Forschungsfragen (inkl. beispielhafter
 Subforschungsfragen) formulieren:
 * Welche technischen, konzeptuellen und didaktischen Aspekte müssen bei der Erstellung, der Gestaltung, der Implementierung sowie der Dissemination und Nutzung der Mobile App berücksichtigt werden?
    * Wie kann das User Interface optimal konzipiert werden, sodass die Anforderungen, die sich hauptsächlich aus der Zielgruppenorientierung ergeben, abgedeckt sind?
-* Welche thematischen Möglichkeiten durch die Aufarbeitung der vorhandenen Entitäten
-und Objekte bieten sich für den Standort an und welchen Einfluss hat dies auf die Datenmodellierung und -präsentation?
+* Welche thematischen Möglichkeiten durch die Aufarbeitung der vorhandenen Entitäten und Objekte bieten sich für den Standort an und welchen Einfluss hat dies auf die Datenmodellierung und -präsentation?
    * Welche Themengebiete lassen sich so abdecken, dass auch die Praktikabilität des realen Spaziergangs zufriedenstellend berücksichtigt ist? (z.B. ausreichende Stationendichte)
 * Welche Nutzungsmuster der App können ausgemacht werden, inwiefern sind diese didaktisch einzuordnen und welche Auswirkungen können diese sowie die Eindrücke der Nutzer:innen auf die Projektumsetzung haben?
    * Welche Wegmuster können festgestellt werden und welche Bedeutung könnte ihnen zugeschrieben werden? (z.B. kehren die Nutzer:innen vermehrt an einer Stelle um und besuchen eine Station nochmals?)
-Letztendlich wird durch das Projekt ein Musterbeispiel erstellt, das ebenso auf alle relevanten
-Aspekte hin kritisch reflektiert wird. Hiermit wird ein wertvoller interdisziplinärer Beitrag geleistet, denn zukünftige digitale Aufbereitungen geschichtsträchtiger Orte und Objekte können
-sich an den Erkenntnissen und Ergebnissen des Projekts orientieren und darauf aufbauen. Zu
-diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. des Workflows angefertigt. Diese ermöglichen eine Nachnutzung und Weiterentwicklung auch nach Ablauf des Projektes.
+
+Letztendlich wird durch das Projekt ein Musterbeispiel erstellt, das ebenso auf alle relevanten Aspekte hin kritisch reflektiert wird. Hiermit wird ein wertvoller interdisziplinärer Beitrag geleistet, denn zukünftige digitale Aufbereitungen geschichtsträchtiger Orte und Objekte können sich an den Erkenntnissen und Ergebnissen des Projekts orientieren und darauf aufbauen. Zu diesem Zweck wird eine systematische Dokumentation der nötigen Prozesse bzw. des Workflows angefertigt. Diese ermöglichen eine Nachnutzung und Weiterentwicklung auch nach Ablauf des Projektes.
 
 ## Projektorganisation
 
